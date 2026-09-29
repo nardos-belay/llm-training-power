@@ -1,0 +1,11 @@
+# PyTorch comes preinstalled with Lambda Stack. If `python -c "import torch; print(torch.__version__)"`
+# shows < 2.3, upgrade it:  pip install -U torch --index-url https://download.pytorch.org/whl/cu121
+transformers>=4.44
+datasets>=2.20
+huggingface_hub>=0.24
+accelerate>=0.33
+nvidia-ml-py>=12.535
+pandas
+matplotlib
+tensorboard
+torch-tb-profiler
